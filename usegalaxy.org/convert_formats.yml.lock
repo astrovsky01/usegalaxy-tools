@@ -7,6 +7,7 @@ tools:
   owner: iuc
   revisions:
   - 27673f5b5343
+  - 28e85c2ef178
   - 359e043a285c
   - 767943cd85bf
   - 7ecb45126cd2
@@ -17,6 +18,7 @@ tools:
 - name: bbgbigwig
   owner: iuc
   revisions:
+  - 2d24e59a351a
   - b95435276746
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
@@ -52,6 +54,7 @@ tools:
   owner: devteam
   revisions:
   - 02a5f43cd5d1
+  - 4ba5af45b658
   - 77b41c89d856
   - 8979c288aefb
   - e282bc27be9a
@@ -62,6 +65,7 @@ tools:
   revisions:
   - 2dcfbbf9071a
   - 68f57cc8fad0
+  - 6fe60ee81d7a
   - 78fb18899c99
   - b8cdc0507586
   tool_panel_section_id: convert_formats
@@ -71,6 +75,7 @@ tools:
   revisions:
   - 297962e79f39
   - 4844c1810c16
+  - 5e0a8c02887c
   - a64c24430f5e
   - ac3fed111eb6
   tool_panel_section_id: convert_formats
@@ -81,6 +86,7 @@ tools:
   - 43807a65369f
   - 4b347702c4aa
   - 614a63f14adf
+  - 9af11085c5c6
   - ccf4e1d1fcbe
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
@@ -98,6 +104,7 @@ tools:
   - 158b5b2a164a
   - 60ca8d013263
   - 6ee334657360
+  - 908df9a9f86b
   - e13f565068d6
   - e5340c09200a
   tool_panel_section_id: convert_formats
@@ -107,6 +114,7 @@ tools:
   revisions:
   - 50b7875a49d0
   - 91efc13d3ec1
+  - b1c12a94db6f
   - cdbdce00f5f6
   - ee86b27291b5
   - f4a70882a71b
@@ -117,6 +125,7 @@ tools:
   revisions:
   - 282a658c6569
   - 5f893ed3c5ed
+  - 754f70dd85ae
   - e72c320c17c1
   - e8d84292e510
   - f7229c8445da
@@ -131,12 +140,14 @@ tools:
   - 97979c3d179f
   - b21851ddcc79
   - d4965adac10c
+  - d8649c4e4c3a
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
 - name: crossmap_gff
   owner: iuc
   revisions:
   - 09c6a9e067f9
+  - 0eb744382179
   - 42b239a32349
   - 4d97434ea0fb
   - 75a08e10cc76
@@ -154,6 +165,7 @@ tools:
 - name: gtftobed12
   owner: iuc
   revisions:
+  - 33de73363690
   - 57d45064f114
   - 75a14cc16d4d
   - b026dae67fba
@@ -164,6 +176,7 @@ tools:
   revisions:
   - 356dc923f8d3
   - 3c6f9e8a4c17
+  - 549bf96a2b5b
   - 8067dfa00ed2
   - e9bbe2f71784
   tool_panel_section_id: convert_formats
@@ -198,6 +211,7 @@ tools:
   - 3e436657dcd0
   - 4dea02886337
   - 69e0806b63a4
+  - 88fecd593368
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
 - name: compress_file
@@ -214,11 +228,13 @@ tools:
   - 39881709807e
   - 3e81299dfce3
   - 8dbc700cb940
+  - db7c0226ebd9
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
 - name: msconvert
   owner: galaxyp
   revisions:
+  - 252d185267fc
   - 3cf310697624
   - 545054b15d7c
   - 6153e8ada1ee
@@ -229,6 +245,7 @@ tools:
   owner: iuc
   revisions:
   - 98704d357ede
+  - 99390cf2f6a9
   - a2f83a375bf2
   - fa49730d1d4b
   tool_panel_section_id: convert_formats
@@ -238,11 +255,13 @@ tools:
   revisions:
   - 0bfdf46e5e31
   - 7f7f2ee03430
+  - 9a275b659c7e
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
 - name: tooldistillator
   owner: iuc
   revisions:
+  - 4ac5179f245c
   - 65a69de1e294
   - 8d6686664021
   - a7387ce2a8ca
@@ -253,6 +272,7 @@ tools:
   owner: iuc
   revisions:
   - 24eec94e6dfc
+  - 3a66889baf43
   - 6ff67d2860e1
   - def7a82d23e1
   - f3233d395549
@@ -261,6 +281,7 @@ tools:
 - name: ucsc_maftoaxt
   owner: iuc
   revisions:
+  - 3191e6dd3a23
   - 3a4256d4f079
   - a6540beef35f
   tool_panel_section_id: convert_formats
@@ -269,6 +290,7 @@ tools:
   owner: iuc
   revisions:
   - 31a442afee19
+  - 66c6bc690c0e
   - 8990ed3ff747
   - f063c97a7f8f
   tool_panel_section_id: convert_formats
@@ -278,6 +300,7 @@ tools:
   revisions:
   - 3c19c84fbce2
   - a40dd4fd3096
+  - c8eefc6bf631
   - d9965e143053
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
@@ -285,5 +308,6 @@ tools:
   owner: iuc
   revisions:
   - 55efc5c37c16
+  - da5c7dbd14b9
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats

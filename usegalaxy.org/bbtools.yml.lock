@@ -13,6 +13,7 @@ tools:
   - bf0cb5dd02f2
   - d1f62024a08b
   - d58c27d2c5a7
+  - e629753431f5
   tool_panel_section_id: bbtools
   tool_panel_section_label: BBTools
 - name: bbtools_bbmap
@@ -25,6 +26,7 @@ tools:
   - 7f19559b8b55
   - 8015d7ab8357
   - b394de3cf6e8
+  - d758d31ec054
   tool_panel_section_id: bbtools
   tool_panel_section_label: BBTools
 - name: bbtools_bbmerge
@@ -35,6 +37,7 @@ tools:
   - 5d8b93c0731f
   - 6d084528a6f1
   - 82ced0e47b9d
+  - c04ab3e8c932
   - c05232655d00
   - cab19c0452c4
   tool_panel_section_id: bbtools
@@ -43,6 +46,7 @@ tools:
   owner: iuc
   revisions:
   - 057c13b2dc42
+  - 0ed0510b7712
   - 1baa4ad1ac2f
   - 1ef267476a17
   - 3fc12917bbdb
@@ -56,6 +60,7 @@ tools:
   revisions:
   - 3854db061e6e
   - 66b138a2e74c
+  - 68564cf83cb0
   - 7e041c120b96
   - adec76ebc868
   - df9743790176
@@ -69,6 +74,7 @@ tools:
   - 0ddf147d1897
   - 20aef74d20a1
   - 654c9da47f74
+  - a0299487d224
   - cbc75076778f
   - ce13b4678f18
   - e4fb34b79770
